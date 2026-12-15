@@ -58,10 +58,9 @@ All public tests pass:
 |---|---|
 | `interpreterv1.py` … `interpreterv4.py` | **My interpreters, one per project** |
 | `v1/` … `v4/` | Test programs: `tests/` with expected output, `fails/` with expected errors |
-| `p1spec/` … `p4spec/` | Language specification for each project |
 | `brewlex.py`, `brewparse.py`, `element.py`, `intbase.py`, `ply/` | Lexer, parser, AST and interpreter base class, provided by the course |
 | `tester.py`, `harness.py` | Test runner, provided by the course |
 
 ## Attribution
 
-The parser, framework, test runner, tests and specifications were written by [Carey Nachenberg](http://careynachenberg.weebly.com/) and the CS 131 teaching assistants, and are not covered by any open-source license. The interpreters (`interpreterv1.py` to `interpreterv4.py`) are my own work.
+The parser, framework, test runner and tests were written by [Carey Nachenberg](http://careynachenberg.weebly.com/) and the CS 131 teaching assistants, and are not covered by any open-source license. The interpreters (`interpreterv1.py` to `interpreterv4.py`) are my own work. The project specifications belong to the course and are not included here.
